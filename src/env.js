@@ -1,5 +1,7 @@
+// The Behance API key comes from the environment, never the repo:
+// put REACT_APP_BEHANCE_API_KEY=<your key> in .env.local (git-ignored).
 const env = {
-    apiKey : "GsHtYQW8kedZG5d2ob7p3bITfhP2MQBs",
+    apiKey : process.env.REACT_APP_BEHANCE_API_KEY,
     apiURL : "//api.behance.net/v2/"
 };
 
